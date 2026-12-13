@@ -1,42 +1,79 @@
+/* 导入字体 */
 @import url(font.css);
+/* 导入标题栏部分 */
+@import url(mpage.css);
 
+/* 定义根样式 */
 :root {
-  --bdcolor: rgb(204, 204, 204);
-  --bgcolor: rgb(255, 255, 255);
-  --strongcolor: rgb(255, 45, 90);
-  font-family: kt;
+  --bdcolor: 204, 204, 204;
+  --bgcolor: 255, 255, 255;
+  --strongcolor: 14, 117, 212;
+  font-family: fontregular;
+  background-image: url(../assets/bgimage.jpg);
+  background-repeat: no-repeat;
+  padding: 0;
+  background-size: cover;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  color: var(--strongcolor);
+body {
+  margin: 0;
+}
+/* 标题样式 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: rgb(var(--strongcolor));
+  text-shadow: 2px 2px 2px rgb(4, 48, 168);
   font-weight: bold;
+}
+:is(h1, h2, h3, h4, h5, h6).header {
   text-align: center;
 }
-
-h1::after,
-h1::before {
+:is(h1, h2, h3, h4, h5, h6).header::after,
+:is(h1, h2, h3, h4, h5, h6).header::before {
   content: "——";
 }
 
-div.header {
+/* 头部标题栏 */
+div#header {
   display: flex;
   align-items: center;
-  border-bottom: var(--bdcolor) solid 1.5px;
+  border-bottom: rgb(var(--bdcolor)) solid 1.5px;
   margin: 0;
   width: 100%;
   font-size: 1.5em;
   font-weight: bold;
   position: sticky;
-  background-color: var(--bgcolor);
+  background-color: rgba(var(--bgcolor), 0.5);
+  backdrop-filter: blur(5px);
   top: 0;
+  /* 校徽 */
   img {
     width: 3em;
     height: 3em;
     margin: 0.5em;
+    border-radius: 100%;
   }
 }
-
+/* 页面主体部分 */
 div#body {
-    min-height: 50em;
-
+  min-height: 50em;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 1em;
 }
+/* 链接部分 */
+a {
+  color: rgb(var(--strongcolor));
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+div.ct {
+  border: 3px dotted rgb(var(--strongcolor));
+}
+

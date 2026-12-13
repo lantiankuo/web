@@ -1,4 +1,16 @@
 @font-face {
-    font-family: kt;
-    src: url(../Assets/Web-appear-font-normal.ttf);
+    font-family: web-noraml;
+    src: url(assets\normal.ttf);
+}
+
+@font-face {
+    font-family: fontregular;
+    src: url(assets\font-regular.ttf);
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: fontregular;
+    src: url(assets\font-bold.ttf);
+    font-weight: bold;
 }

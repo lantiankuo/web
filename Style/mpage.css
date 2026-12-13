@@ -1,21 +1,23 @@
 div#topbar{
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr;
-  background-color: var(--bgcolor);
-  border-radius: 8px;
+  background-color: rgb(var(--bgcolor));
   a{
     text-align: center;
     padding: 4px;
-    background-color: var(--bgcolor);
-    border: 1px var(--bdcolor) solid;
+    background-color: rgb(var(--bgcolor));
+    border: 1px rgb(var(--bdcolor)) solid;
     border-radius: 8px;
     border-top-width: 0;
     font-weight: 600;
-    transition: background-color 0.6s, font-size 0.6s;
+    transition: background-color 0.6s, font-size 0.6s, color 0.6s;
+    text-decoration: none;
+    color: #000;
 
   }
   a:hover{
-    background-color: rgb(235, 250, 27);
+    background-color: rgb(var(--strongcolor));
     font-size: 1.15em;
+    color: rgb(var(--bgcolor));
   }
 }
